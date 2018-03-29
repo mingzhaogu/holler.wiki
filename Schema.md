@@ -14,5 +14,18 @@
 + index on `username`, `unique: true`
 + index on `session_token`, `unique: true`
 
+
+## `messages`
+|column           |data type|details                      |
+|-----------------|:-------:|-----------------------------|
+|id               |integer  |not null, primary key        |
+|sender_id        |integer  |not null, indexed, unique    |
+|conversation_id  |integer  |not null, indexed, unique    |
+|body             |body     |not null                     |
+
++ index on `sender_id`, `unique: true`
++ index on `conversation_id`, `unique: true`
+
+
 ## Visual Diagram
 ![DatabaseModel](https://i.imgur.com/sqslE6f.png)
