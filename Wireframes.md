@@ -1,2 +1,2 @@
 Log In Page
-![Log In](https://imgur.com/258Gjvd)
+![Log In](https://i.imgur.com/258Gjvd.png)
