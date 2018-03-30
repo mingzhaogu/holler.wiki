@@ -1,12 +1,10 @@
-# Holler Routes
-
 ## Frontend Routes
 + `/login`
 + `/signup`
 + `/users/:userId` OR `/conversations/:conversationId` - conversation
 + `/conversation/new` - new conversation
 
----
+-
 
 ## API Endpoints
 
