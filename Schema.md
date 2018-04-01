@@ -63,8 +63,8 @@
 + index on `user_id` & `conversation_id, `unique: true`
 + index on `conversation_id`, `unique: true`
 + associations:
-+ note to self: potentially add a 'most recent message timestamp' field for optimization?+ `belongs_to` `user`
-+ note to self: potentially add a 'most recent message timestamp' field for optimization?+ `belongs_to` `conversation`
+  + `belongs_to` `user`
+  + `belongs_to` `conversation`
 
 ## Visual Diagram
 + note to self: is the Friendship Table necessary? should that be left as a bonus?
