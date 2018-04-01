@@ -5,9 +5,11 @@ Holler, a Messenger clone, is a social media application that allows user to com
 ## 2. New account creation, login, and guest/demo login (04/04/2018, 2 days).
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
+
    Later on, implement dual-login to test live chat
 
 + Users can't use certain features without loggin in
+
    Auth and Protected Routes
 
 ## 3. Direct conversations.
@@ -18,10 +20,12 @@ Holler, a Messenger clone, is a social media application that allows user to com
 
 ## 5. Live Chat.
 + Users can communicate using live chat
+
    Action Cable / WebSockets
 
 ## 6. Emojis/GIFs.
 + Users can send emojis and/or gifs to other users
+
    Giphy API
 
 ## 7. Production README (4/13/2018, 0.5 days).
