@@ -6,7 +6,6 @@ Holler, a Messenger clone, is a social media application that allows user to com
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
   - Later on, implement dual-login to test live chat
-
 + Users can't use certain features without loggin in
   - Auth and Protected Routes
 
