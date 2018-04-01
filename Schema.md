@@ -37,6 +37,7 @@
 
 ## `conversations`
 + note to self: potentially add a 'most recent message timestamp' field for optimization?
+
 |column           |data type|details                      |
 |-----------------|:-------:|-----------------------------|
 |id               |integer  |not null, primary key        |
