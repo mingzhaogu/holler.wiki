@@ -29,7 +29,7 @@
     },
   },
   ui: {
-     oading: true/false
+    loading: true/false
   },
   errors: {
     login: ["Incorrect login credentials."],
