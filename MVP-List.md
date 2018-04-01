@@ -29,3 +29,7 @@ Holler, a Messenger clone, is a social media application that allows user to com
    Giphy API
 
 ## 7. Production README (4/13/2018, 0.5 days).
+
+## Bonuses:
++ Implement likes/reactions on individual messages.
++ User Search.
