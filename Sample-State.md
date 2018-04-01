@@ -5,7 +5,7 @@
       1: {
         id: 1,
         username: "",
-        imgUrl: ",
+        imgUrl: "",
       },
       2: {
         id: 2,
