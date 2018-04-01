@@ -10,7 +10,7 @@
       2: {
         id: 2,
         username: "",
-        imgUrl: ",
+        imgUrl: "",
       },
     },
     messages: {
