@@ -13,10 +13,10 @@
 
 + index on `username`, `unique: true`
 + index on `session_token`, `unique: true`
-
-+ `has_many` `conversation_memberships`
-+ `has_many` `conversations` through `conversation_memberships`
-+ `has_many` `messages`
++ associations:
+  + `has_many` `conversation_memberships`
+  + `has_many` `conversations` through `conversation_memberships`
+  + `has_many` `messages`
 
 
 ## `messages`
@@ -31,22 +31,23 @@
 
 + index on `sender_id`, `unique: true`
 + index on `conversation_id`, `unique: true`
-
-+ `belongs_to` `sender`
-+ `belongs_to` `conversation`
++ associations:
+  + `belongs_to` `sender`
+  + `belongs_to` `conversation`
 
 ## `conversations`
++ note to self: potentially add a 'most recent message timestamp' field for optimization?
 |column           |data type|details                      |
 |-----------------|:-------:|-----------------------------|
 |id               |integer  |not null, primary key        |
 |chat_name        |string   |                             |
 |created_at       |datetime |not null                     |
 |updated_at       |datetime |not null                     |
-+ note to self: potentially add a 'most recent message timestamp' field for optimization?
 
-+ `has_many` `conversation_memberships`
-+ `has_many` `users` through `conversation_memberships`
-+ `has_many` `messages`
++ associations
+  + `has_many` `conversation_memberships`
+  + `has_many` `users` through `conversation_memberships`
+  + `has_many` `messages`
 
 
 ## `convo_memberships`
@@ -61,9 +62,9 @@
 
 + index on `user_id` & `conversation_id, `unique: true`
 + index on `conversation_id`, `unique: true`
-
-+ `belongs_to` `user`
-+ `belongs_to` `conversation`
++ associations:
++ note to self: potentially add a 'most recent message timestamp' field for optimization?+ `belongs_to` `user`
++ note to self: potentially add a 'most recent message timestamp' field for optimization?+ `belongs_to` `conversation`
 
 ## Visual Diagram
 + note to self: is the Friendship Table necessary? should that be left as a bonus?
