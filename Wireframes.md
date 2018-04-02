@@ -5,4 +5,4 @@
 ![Main Page](https://i.imgur.com/pclnZrU.png)
 
 ## Component Boxes
-![Component Boxes](https://i.imgur.com/28XWmlX.png)
+![Component Boxes](https://i.imgur.com/56F6cyb.png)
