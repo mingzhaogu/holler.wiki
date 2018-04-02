@@ -26,5 +26,6 @@ Holler, a Messenger clone, is a social media application that allows user to com
 ## 7. Production README (4/13/2018, 0.5 days).
 
 ## Bonuses:
++ Friends.
 + Implement likes/reactions on individual messages.
 + User Search.
