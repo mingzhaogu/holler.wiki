@@ -11,7 +11,7 @@
 + `POST /api/users` - sign up
 + ~~`GET /api/users/:id` OR~~ `/api/conversations/:conversationId`- conversation
 
-   ~~`users` - { id: #, username: "", imgUrl: "" }  ~~
+   ~~`users` - { id: #, username: "", imgUrl: "" }~~  
    `conversations` - { users: { JSON of all users in the conversation }, messages: { JSON of all messages in convo }}
 
 ### `conversation`
