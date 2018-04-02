@@ -17,12 +17,12 @@
 + `App`
   + `NavBar` (left column)
     - `Nav`
-    - `MessageList`
+    - `MessageList` - (all conversations/users in the conversation)
   + `MainPage` (all other Components are rendered inside here)
-    - `FriendBar`
+    - `FriendBar` - (friend details)
     - `MessageView`
-      * `LiveChat`
-      * `Input`
+      * `LiveChat` - (conversation messages)
+      * `Input` - (maintain it's own state, add to messages/conversation)
       * `MessageAdditions`
-    - `FriendDetails` (retractable)
+    - `FriendDetails` (retractable, friend details)
   + `Footer` (haven't decided what this is for, but will include anyway for now)
