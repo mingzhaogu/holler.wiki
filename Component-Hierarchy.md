@@ -1,6 +1,6 @@
-# Bluebird Component Hierarchy
+# Component Hierarchy
 
-## General
+~~## General
 + `App`
   + `NavBar`
     + `FriendBar`
@@ -11,7 +11,7 @@
       + `Input`
       + `MessageNav`
     + `FriendDetails`
-  + `Footer`
+  + `Footer`~~
 
 ## Alternate
 + `App`
