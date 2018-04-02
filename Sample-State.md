@@ -27,6 +27,11 @@
         conversationId: 2,
       },
     },
+    conversation: {
+      1: {
+        id: 1
+        users: [1, 2]
+    },
   },
   ui: {
     loading: true/false
