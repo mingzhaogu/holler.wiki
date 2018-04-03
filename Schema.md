@@ -22,12 +22,15 @@
 
 
 ## `messages`
++ bonus: incorporate sending images
+
 |column           |data type|details                      |
 |-----------------|:-------:|-----------------------------|
 |id               |integer  |not null, primary key        |
 |sender_id        |integer  |not null, indexed, unique    |
 |conversation_id  |integer  |not null, indexed, unique    |
 |body             |body     |not null                     |
+|type             |text     |not null, BONUS: IMG UPLOAD  |
 |created_at       |datetime |not null                     |
 |updated_at       |datetime |not null                     |
 
