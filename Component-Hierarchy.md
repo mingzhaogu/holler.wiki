@@ -49,4 +49,5 @@ functional component
 #### `FriendDetails`
 functional component
 
-## `Footer` (haven't decided what this is for, but will include anyway for now)
+## `Footer`
++ (haven't decided what this is for, but will include anyway for now)
