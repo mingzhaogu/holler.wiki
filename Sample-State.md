@@ -5,12 +5,12 @@
       1: {
         id: 1,
         username: "lilo_pelekai",
-        imgUrl: "https://freeclipartimage.com//storage/upload/lilo-and-stitch-clip-art/lilo-and-stitch-clip-art-7.gif",
+        imageUrl: "https://freeclipartimage.com//storage/upload/lilo-and-stitch-clip-art/lilo-and-stitch-clip-art-7.gif",
       },
       2: {
         id: 2,
         username: "stitch626",
-        imgUrl: "https://uploads.scratch.mit.edu/users/avatars/1361/0949.png",
+        imageUrl: "https://uploads.scratch.mit.edu/users/avatars/1361/0949.png",
       },
     },
     messages: {
@@ -44,7 +44,7 @@
     currentUser: {
       id: 1,
       username: "stitch626",
-      imgUrl: "https://uploads.scratch.mit.edu/users/avatars/1361/0949.png",
+      imageUrl: "https://uploads.scratch.mit.edu/users/avatars/1361/0949.png",
     },
   },
 }
