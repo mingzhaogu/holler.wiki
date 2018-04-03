@@ -17,13 +17,13 @@
       1: {
         id: 1, 
         body: "Yoo porma dissy!",
-        sendeeId: 1,
+        senderId: 1,
         conversationId: 1,
       },
       2: {
         id: 2, 
         body: "I'm sorry I bit you... and pulled your hair... and punched you in the face...",
-        sendeeId: 1,
+        senderId: 1,
         conversationId: 2,
       },
     },
