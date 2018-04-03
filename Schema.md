@@ -6,6 +6,8 @@
 |id               |integer  |not null, primary key        |
 |username         |string   |not null, indexed, unique    |
 |image_url        |string   |                             |
+|first_name       |string   |                             |
+|last_name        |string   |                             |
 |password_digest  |string   |not null                     |
 |session_token    |string   |not null, indexed, unique    |
 |created_at       |datetime |not null                     |
