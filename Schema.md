@@ -27,8 +27,8 @@
 |column           |data type|details                      |
 |-----------------|:-------:|-----------------------------|
 |id               |integer  |not null, primary key        |
-|sender_id        |integer  |not null, indexed, unique    |
-|conversation_id  |integer  |not null, indexed, unique    |
+|sender_id        |integer  |not null, indexed            |
+|conversation_id  |integer  |not null, indexed            |
 |body             |body     |not null                     |
 |type             |string   |not null, BONUS: IMG UPLOAD  |
 |created_at       |datetime |not null                     |
