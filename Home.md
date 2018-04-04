@@ -2,7 +2,7 @@ Welcome to the holler wiki!
 
 # Holler Proposal
 
-[Holler on Heroku]() -- temporary invalid link
+## [Holler on Heroku](https://holler-messenger.herokuapp.com/#/)
 
 + [MVP list][mvp-list]
 + [Schema][schema]
