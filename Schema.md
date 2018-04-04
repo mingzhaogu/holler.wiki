@@ -66,7 +66,7 @@
 |created_at       |datetime |not null                     |
 |updated_at       |datetime |not null                     |
 
-+ index on `user_id` & `conversation_id, `unique: true`
++ index on `user_id` & `conversation_id`, `unique: true`
 + index on `conversation_id`, `unique: true`
 + associations:
   + `belongs_to` `user`
