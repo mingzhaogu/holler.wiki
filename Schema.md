@@ -30,12 +30,12 @@
 |sender_id        |integer  |not null, indexed, unique    |
 |conversation_id  |integer  |not null, indexed, unique    |
 |body             |body     |not null                     |
-|type             |text     |not null, BONUS: IMG UPLOAD  |
+|type             |string   |not null, BONUS: IMG UPLOAD  |
 |created_at       |datetime |not null                     |
 |updated_at       |datetime |not null                     |
 
-+ index on `sender_id`, `unique: true`
-+ index on `conversation_id`, `unique: true`
++ index on `sender_id`, ~~`unique: true`~~
++ index on `conversation_id`, ~~`unique: true`~~
 + associations:
   + `belongs_to` `sender`
   + `belongs_to` `conversation`
